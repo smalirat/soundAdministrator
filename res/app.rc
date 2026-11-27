@@ -1,0 +1,34 @@
+// Resources of sound_admin.exe: program icon, manifest and version info.
+// Compiled with rc.exe (see build.bat).
+#include <windows.h>
+#include "..\src\resource.h"
+
+// Icons generated from Fluent UI System Icons (MIT) by make_icons.ps1.
+IDI_APP         ICON "app.ico"
+IDI_TRAY_NONE   ICON "tray_none.ico"
+IDI_TRAY_STEREO ICON "tray_stereo.ico"
+IDI_TRAY_MIC    ICON "tray_mic.ico"
+CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST "app.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Sound Administrator"
+            VALUE "ProductName", "Sound Administrator"
+            VALUE "FileVersion", "1.0.0"
+            VALUE "ProductVersion", "1.0.0"
+            VALUE "OriginalFilename", "sound_admin.exe"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
